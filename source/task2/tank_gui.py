@@ -272,6 +272,7 @@ class TankBattleApp:
         game_map = GameMap.from_file(self.maps[self.map_idx])
         self.state = GameState.from_map(game_map, max_cycles=200)
         self.renderer = BoardRenderer(self.state, self.fonts)
+        self.status_msg = ""
         self._build_agent(0)
         self._build_agent(1)
         self.last_actions = ["-", "-"]
